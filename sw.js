@@ -1,7 +1,7 @@
 /* AURANZA service worker: network-first HTML, cache static same-origin assets, safe offline fallback. */
-const CACHE_NAME='auranza-shell-v1';
+const CACHE_NAME='auranza-shell-v2';
 const OFFLINE_URL='/offline.html';
-const SHELL_URLS=['/','/index.html','/site.webmanifest','/icon.svg',OFFLINE_URL];
+const SHELL_URLS=['/','/index.html','/services.html','/about.html','/portfolio.html','/process.html','/insights.html','/contact.html','/privacy.html','/site.webmanifest','/icon.svg',OFFLINE_URL];
 self.addEventListener('install',event=>{
  event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(SHELL_URLS)).then(()=>self.skipWaiting()));
 });
