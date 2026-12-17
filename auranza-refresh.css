@@ -70,3 +70,30 @@ footer,.footer{border-top:1px solid var(--az-line)!important;background:#0d0e11!
 @media(max-width:900px){.hero.az-flagship-hero .hero-grid{grid-template-columns:1fr!important}.hero.az-flagship-hero .studio-visual{max-width:640px;width:100%;margin:20px auto 0}}
 @media(max-width:560px){.hero.az-flagship-hero h1{font-size:clamp(2.9rem,12vw,4rem)!important;line-height:1.02!important}.hero.az-flagship-hero .hero-copy>p{font-size:.98rem!important}.hero.az-flagship-hero .studio-visual.az-flagship-visual{min-height:360px!important;padding:18px!important}.hero.az-flagship-hero .hero-actions{display:grid!important;grid-template-columns:1fr!important}.hero.az-flagship-hero .hero-actions .btn{width:100%}.service{min-height:0!important;padding:22px!important}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+
+/* Figma homepage implementation — responsive layout, not a color-only overlay */
+.az-figma-home{min-height:600px!important;padding:72px 0 78px!important;background:radial-gradient(ellipse at 78% 28%,rgba(181,138,88,.10),transparent 34%),#101114!important}
+.az-figma-home .hero-grid{display:grid!important;grid-template-columns:minmax(0,1.1fr) minmax(360px,.9fr)!important;align-items:center!important;gap:clamp(32px,5vw,76px)!important}
+.az-figma-home .hero-copy{max-width:700px}
+.az-figma-home .hero-copy .eyebrow{font-size:.68rem!important;letter-spacing:.14em!important}
+.az-figma-home h1{font-size:clamp(3.5rem,6.2vw,5.25rem)!important;line-height:1.04!important;letter-spacing:-.065em!important;margin:24px 0!important;max-width:760px}
+.az-figma-home h1 em{color:#d2ae7c!important}
+.az-figma-home .hero-copy>p{font-size:1.06rem!important;line-height:1.7!important;max-width:570px!important;color:#b7b4ae!important}
+.az-figma-home .hero-actions{gap:12px!important;margin-top:28px!important}
+.az-figma-home .hero-actions .btn{min-height:54px!important;padding:0 21px!important;border-radius:7px!important}
+.az-figma-home .hero-note{margin-top:42px!important;font-size:.69rem!important;letter-spacing:.08em;color:#d2ae7c!important}
+.az-figma-home .az-figma-visual{min-height:430px!important;padding:26px!important;border:1px solid #303238!important;border-radius:18px!important;background:radial-gradient(circle at 50% 36%,rgba(181,138,88,.14),transparent 38%),linear-gradient(145deg,#1b1d22,#121318)!important}
+.az-figma-home .az-visual-art{height:178px!important;position:relative!important;display:grid;place-items:center}
+.az-figma-home .az-art-ring{position:absolute;width:142px;height:142px;border:1px solid rgba(181,138,88,.58);border-radius:50%;transform:rotate(-24deg) scaleY(.55)}
+.az-figma-home .az-ring-two{width:190px;height:190px;transform:rotate(48deg) scaleY(.42);border-color:rgba(181,138,88,.24)}
+.az-figma-home .az-art-core{width:82px;height:82px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#d2ae7c,#9b7145);color:#101114;font-size:1.25rem;font-weight:800;box-shadow:0 0 65px rgba(181,138,88,.22)}
+.az-figma-home .az-art-core span{font-size:.75rem;margin:0 3px}
+.az-figma-home .az-art-label{position:absolute;font-size:.52rem;letter-spacing:.15em;color:#a7a29a}
+.az-figma-home .az-label-top{top:12px;left:2px}.az-figma-home .az-label-bottom{bottom:8px;right:2px}
+.az-figma-home .visual-main{border-top:1px solid #34353b!important;padding:20px 0 16px!important}
+.az-figma-home .visual-headline{font-size:clamp(2.25rem,3.5vw,3.15rem)!important;line-height:.98!important;margin:12px 0 16px!important}
+.az-figma-home .visual-headline em{color:#d2ae7c!important}
+.az-figma-home .visual-caption{border-top:1px solid #34353b!important;padding-top:13px!important}
+@media(max-width:900px){.az-figma-home{padding:54px 0 60px!important}.az-figma-home .hero-grid{grid-template-columns:1fr!important;gap:34px!important}.az-figma-home .az-figma-visual{width:100%;max-width:640px;margin:auto}}
+@media(max-width:560px){.az-figma-home{padding:42px 0 48px!important;min-height:0!important}.az-figma-home h1{font-size:clamp(2.8rem,12vw,4rem)!important}.az-figma-home .hero-copy>p{font-size:.96rem!important}.az-figma-home .hero-actions{display:grid!important;grid-template-columns:1fr!important}.az-figma-home .hero-actions .btn{width:100%}.az-figma-home .az-figma-visual{min-height:0!important;padding:18px!important}.az-figma-home .az-visual-art{height:150px!important}.az-figma-home .visual-headline{font-size:2.35rem!important}}
