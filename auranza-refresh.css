@@ -178,3 +178,8 @@ body a,body button{min-height:44px}
 body section[id],body main[id]{scroll-margin-top:100px}
 body h1,body h2,body h3{letter-spacing:-.025em!important;word-spacing:.02em}
 @media(prefers-reduced-motion:reduce){body .az-about-cta h2{opacity:1!important;transform:none!important}}
+
+.form-privacy{margin:8px 0 14px!important;color:#c8c2b8!important;font-size:.82rem!important;line-height:1.6!important}
+.form-privacy a{color:#e2c18d!important;text-decoration:underline!important;text-underline-offset:3px}
+.form-privacy span[aria-hidden="true"]{color:#e2c18d!important;font-weight:800}
+@media(min-width:851px){body header nav a,body footer a{padding:10px 8px!important;min-height:44px!important;display:inline-flex!important;align-items:center!important}}
