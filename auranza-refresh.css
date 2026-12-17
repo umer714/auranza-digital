@@ -97,3 +97,54 @@ footer,.footer{border-top:1px solid var(--az-line)!important;background:#0d0e11!
 .az-figma-home .visual-caption{border-top:1px solid #34353b!important;padding-top:13px!important}
 @media(max-width:900px){.az-figma-home{padding:54px 0 60px!important}.az-figma-home .hero-grid{grid-template-columns:1fr!important;gap:34px!important}.az-figma-home .az-figma-visual{width:100%;max-width:640px;margin:auto}}
 @media(max-width:560px){.az-figma-home{padding:42px 0 48px!important;min-height:0!important}.az-figma-home h1{font-size:clamp(2.8rem,12vw,4rem)!important}.az-figma-home .hero-copy>p{font-size:.96rem!important}.az-figma-home .hero-actions{display:grid!important;grid-template-columns:1fr!important}.az-figma-home .hero-actions .btn{width:100%}.az-figma-home .az-figma-visual{min-height:0!important;padding:18px!important}.az-figma-home .az-visual-art{height:150px!important}.az-figma-home .visual-headline{font-size:2.35rem!important}}
+
+
+/* Unified AURANZA page system — inner-page layouts */
+:root{--az-ink:#101114;--az-panel:#181a1f;--az-panel-soft:#1d2026;--az-bronze:#b99a70;--az-bronze-light:#d2ae7c;--az-border:rgba(210,174,124,.2)}
+html{scroll-padding-top:100px}
+body{background-color:#101114!important;color:#f2f0eb!important}
+body header,body .topbar{background:rgba(16,17,20,.9)!important;border-bottom:1px solid rgba(255,255,255,.08)!important;backdrop-filter:blur(18px)!important}
+body header nav,body .topbar nav{min-height:76px}
+body .logo{font-family:Manrope, sans-serif!important;font-weight:800!important;letter-spacing:.17em!important;color:#f3f0e9!important}
+body .nav-links,body .navlinks{gap:clamp(14px,2.2vw,28px)!important}
+body .nav-links a,body .navlinks a{font-size:.86rem!important;color:#d4d0c8!important;transition:color .2s ease}
+body .nav-toggle,body .menu{border:1px solid var(--az-border)!important;border-radius:6px!important;background:rgba(255,255,255,.035)!important;color:#f4f0e8!important}
+body main{overflow:clip}
+body main>section:first-child,body main>.page-hero,body main>.hero,body main>.intro,body main>.page-intro{
+ background:radial-gradient(ellipse at 78% 12%,rgba(185,154,112,.12),transparent 38%),linear-gradient(180deg,#141519 0%,#101114 100%)!important;
+ border-bottom:1px solid rgba(255,255,255,.055)!important;
+ padding-top:clamp(76px,10vw,138px)!important;padding-bottom:clamp(66px,8vw,108px)!important;
+}
+body main>section:first-child h1,body .page-hero h1,body .hero h1,body main>.intro h1,body main>.page-intro h1{
+ max-width:980px!important;font-size:clamp(2.65rem,6.3vw,5.5rem)!important;line-height:1.02!important;letter-spacing:-.065em!important;color:#f4f1eb!important;margin:18px 0 22px!important
+}
+body main>section:first-child p,body .page-hero p,body .hero p,body main>.intro p,body main>.page-intro p{
+ max-width:720px;color:#b7b3ac!important;font-size:clamp(.98rem,1.5vw,1.12rem)!important;line-height:1.8!important
+}
+body main section:not(:first-child){scroll-margin-top:90px}
+body main section:not(:first-child) h2{font-size:clamp(2rem,4.2vw,3.65rem)!important;line-height:1.08!important;letter-spacing:-.055em!important;color:#f1eee8!important}
+body main section:not(:first-child) h3{letter-spacing:-.035em!important;color:#f0ede7!important}
+body main section:not(:first-child) article,body .service-card,body .portfolio-card,body .project-card,body .insight-card,body .step,body .value-card{
+ background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.012))!important;
+ border:1px solid rgba(210,174,124,.17)!important;border-radius:12px!important;
+ transition:transform .25s ease,border-color .25s ease,background .25s ease!important
+}
+body main section:not(:first-child) article:hover,body .service-card:hover,body .portfolio-card:hover,body .project-card:hover,body .insight-card:hover,body .step:hover,body .value-card:hover{
+ transform:translateY(-4px);border-color:rgba(210,174,124,.42)!important;background:linear-gradient(145deg,rgba(185,154,112,.09),rgba(255,255,255,.018))!important
+}
+body main section:not(:first-child) p,body footer p{color:#aaa69e!important;line-height:1.8}
+body .btn,body .btn.primary,body .button,body .button-primary,body button[type="submit"]{
+ border-radius:7px!important;min-height:46px;transition:transform .2s ease,background .2s ease!important
+}
+body .btn:hover,body .button:hover{transform:translateY(-2px)}
+body footer{background:#0b0c0f!important;border-top:1px solid rgba(255,255,255,.09)!important}
+body input,body textarea,body select{background:#17191e!important;border:1px solid rgba(210,174,124,.22)!important;border-radius:7px!important;color:#f2f0eb!important}
+body details{border-bottom:1px solid rgba(210,174,124,.18)!important;padding:18px 0}
+body details summary{color:#eee9df!important;cursor:pointer}
+body .wrap{width:min(1160px,calc(100% - 44px))!important}
+@media(max-width:760px){
+ body .nav-links,body .navlinks{background:#15171b!important;border:1px solid rgba(210,174,124,.2)!important;border-radius:10px!important;padding:14px!important}
+ body main>section:first-child,body main>.page-hero,body main>.hero,body main>.intro,body main>.page-intro{padding-top:64px!important;padding-bottom:58px!important}
+ body .wrap{width:calc(100% - 36px)!important}
+}
+@media(prefers-reduced-motion:reduce){body *,body *:before,body *:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
